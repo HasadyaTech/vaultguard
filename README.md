@@ -117,7 +117,6 @@ Get-FileHash .\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256
 ### Contact for Acquisition & Private Repo Walkthrough (NDA)
 - **Company / Owner:** HasadyaTech — **Raed Hasadya**
 - **Email:** `hasadyatech@gmail.com`
-- **Marketplace Listing:** `YOUR_ACQUIRE_OR_FLIPPA_URL_HERE` *(optional — link your Acquire.com / Flippa / Microns listing)*
 
 ---
 
