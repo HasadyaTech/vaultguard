@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests;" />
+  <meta name="referrer" content="no-referrer" />
+  <title>VaultGuard — Zero-Knowledge Password Manager for Windows | Zero Forced Cloud</title>
+  <meta
+    name="description"
+    content="Own your passwords with VaultGuard. Local-first Argon2id + AES-256-GCM Windows password manager with 2SKD Emergency Kit, Chrome/Edge autofill, Auto-Type, BYOS sync, and zero-.env CLI."
+  />
+  <meta name="theme-color" content="#070C17" />
+  <meta property="og:title" content="VaultGuard — Own Your Passwords. Zero Forced Cloud. Zero Yearly Rent." />
+  <meta
+    property="og:description"
+    content="Windows-native zero-knowledge password vault with Argon2id + AES-256-GCM, Win+V clipboard exclusion, Anti-Screen-Capture Shield, Chrome/Edge MV3 autofill, BYOS sync, and vg run CLI."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/vaultguard-icon.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/vaultguard-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient background grid & glow -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="VaultGuard Home">
+        <img src="assets/vaultguard-icon.png" alt="VaultGuard Shield Logo" class="brand-logo" width="36" height="36" />
+        <span class="brand-name">VaultGuard</span>
+        <span class="brand-tag">Windows</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-primary btn-sm" data-download-trigger="installer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Download Free
+        </a>
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#features">Features</a>
+      <a href="#compare">Compare</a>
+      <a href="#security">Security</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download" class="btn btn-primary" data-download-trigger="installer">Download Free for Windows</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Windows-Native Zero-Knowledge Vault &middot; Chrome/Edge MV3 + CLI
+          </div>
+
+          <h1 class="hero-title">
+            Own Your Passwords.<br />
+            <span class="text-gradient">Zero Forced Cloud.</span><br />
+            Zero Yearly Rent.
+          </h1>
+
+          <p class="hero-subtitle">
+            VaultGuard is a local-first <strong>Argon2id + AES-256-GCM</strong> password vault engineered for
+            Windows-native defense—blocking <code>Win+V</code> clipboard capture and screen-recording malware,
+            autofilling Chrome, Edge &amp; native desktop apps, and syncing via your own storage.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-primary btn-lg" data-download-trigger="installer">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Download Windows Installer
+            </a>
+            <a href="#compare" class="btn btn-secondary btn-lg">
+              Compare vs 1Password
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14m-6-6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <p class="hero-meta">
+            Windows 10 &amp; 11 (x64) &middot; Free Personal Forever &middot; Pro One-Time $49 &middot; Portable ZIP available
+          </p>
+
+          <!-- Trust Badges -->
+          <div class="trust-badges" role="list" aria-label="Security guarantees">
+            <div class="trust-badge" role="listitem">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>100% Zero-Knowledge</span>
+            </div>
+            <div class="trust-badge" role="listitem">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>79 Security Findings Audited &amp; Hardened</span>
+            </div>
+            <div class="trust-badge" role="listitem">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <span>Offline Ed25519 Licensing</span>
+            </div>
+            <div class="trust-badge" role="listitem">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19" stroke-linecap="round" />
+                <line x1="1" y1="1" x2="23" y2="23" stroke-linecap="round" />
+              </svg>
+              <span>No Telemetry</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Pane Desktop UI Mockup -->
+        <div class="hero-visual" aria-label="Interactive preview of VaultGuard Desktop Application">
+          <div class="mockup-glow" aria-hidden="true"></div>
+          <div class="app-window">
+            <!-- Title Bar -->
+            <div class="app-titlebar">
+              <div class="app-titlebar-left">
+                <img src="assets/vaultguard-icon.png" alt="" width="18" height="18" />
+                <span class="app-title-text">VaultGuard</span>
+                <span class="shield-pill" title="SetWindowDisplayAffinity active">
+                  <span class="status-dot"></span>
+                  Capture Shield ON
+                </span>
+              </div>
+              <div class="app-titlebar-right">
+                <span class="kbd-hint" title="Global Quick Access">Ctrl+Shift+Space</span>
+                <div class="win-controls" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3-Pane Body -->
+            <div class="app-panes">
+              <!-- Pane 1: Sidebar -->
+              <aside class="pane-sidebar" aria-label="Vault navigation">
+                <div class="sidebar-group">
+                  <div class="sidebar-label">VAULTS</div>
+                  <div class="sidebar-item active">
+                    <span class="dot dot-cyan"></span>
+                    <span>All Vaults</span>
+                    <span class="count">148</span>
+                  </div>
+                  <div class="sidebar-item">
+                    <span class="dot dot-blue"></span>
+                    <span>Personal</span>
+                    <span class="count">94</span>
+                  </div>
+                  <div class="sidebar-item">
+                    <span class="dot dot-emerald"></span>
+                    <span>Infra &amp; Dev</span>
+                    <span class="count">54</span>
+                  </div>
+                </div>
+
+                <div class="sidebar-group">
+                  <div class="sidebar-label">CATEGORIES</div>
+                  <div class="sidebar-item"><span>Logins</span><span class="count">112</span></div>
+                  <div class="sidebar-item"><span>SSH &amp; API Keys</span><span class="count">22</span></div>
+                  <div class="sidebar-item"><span>Secure Notes</span><span class="count">14</span></div>
+                </div>
+
+                <!-- Watchtower Score Card -->
+                <div class="watchtower-mini">
+                  <div class="wt-ring-wrap">
+                    <svg class="wt-ring" viewBox="0 0 44 44" aria-hidden="true">
+                      <circle class="wt-track" cx="22" cy="22" r="18"></circle>
+                      <circle class="wt-progress" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="2.26"></circle>
+                    </svg>
+                    <span class="wt-score">98</span>
+                  </div>
+                  <div class="wt-info">
+                    <div class="wt-title">Watchtower</div>
+                    <div class="wt-sub">98/100 &middot; 0 Breached</div>
+                  </div>
+                </div>
+
+                <div class="sync-mini">
+                  <span class="status-dot"></span>
+                  BYOS: OneDrive Synced
+                </div>
+              </aside>
+
+              <!-- Pane 2: Item List -->
+              <div class="pane-list" role="listbox" aria-label="Vault entries">
+                <div class="pane-search">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+                  </svg>
+                  <span>Search 148 encrypted items&hellip;</span>
+                </div>
+
+                <button type="button" class="vault-row active" role="option" aria-selected="true" data-vault-item="aws">
+                  <div class="row-avatar av-amber">AW</div>
+                  <div class="row-meta">
+                    <div class="row-title">AWS Production Root</div>
+                    <div class="row-sub">ops@acmecorp.io</div>
+                  </div>
+                  <span class="row-badge">2FA</span>
+                </button>
+
+                <button type="button" class="vault-row" role="option" aria-selected="false" data-vault-item="github">
+                  <div class="row-avatar av-blue">GH</div>
+                  <div class="row-meta">
+                    <div class="row-title">GitHub Enterprise</div>
+                    <div class="row-sub">dev@acmecorp.io</div>
+                  </div>
+                  <span class="row-badge">SSH</span>
+                </button>
+
+                <button type="button" class="vault-row" role="option" aria-selected="false" data-vault-item="cloudflare">
+                  <div class="row-avatar av-cyan">CF</div>
+                  <div class="row-meta">
+                    <div class="row-title">Cloudflare R2 &amp; DNS</div>
+                    <div class="row-sub">sec@acmecorp.io</div>
+                  </div>
+                  <span class="row-badge">CLI</span>
+                </button>
+
+                <button type="button" class="vault-row" role="option" aria-selected="false" data-vault-item="bank">
+                  <div class="row-avatar av-emerald">SV</div>
+                  <div class="row-meta">
+                    <div class="row-title">Corporate Treasury</div>
+                    <div class="row-sub">finance@acmecorp.io</div>
+                  </div>
+                  <span class="row-badge">2FA</span>
+                </button>
+              </div>
+
+              <!-- Pane 3: Inspector -->
+              <div class="pane-detail" aria-live="polite">
+                <div class="detail-header">
+                  <div class="detail-identity">
+                    <div class="detail-avatar av-amber" id="mockAvatar">AW</div>
+                    <div>
+                      <div class="detail-title" id="mockTitle">AWS Production Root</div>
+                      <div class="detail-domain">
+                        <span class="verified-dot" aria-hidden="true"></span>
+                        <span id="mockDomain">console.aws.amazon.com</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button type="button" class="mini-action-btn" id="mockAutoTypeBtn" title="Target-Verified Auto-Type">
+                    Auto-Type
+                  </button>
+                </div>
+
+                <!-- Username -->
+                <div class="detail-field">
+                  <div class="field-label">USERNAME</div>
+                  <div class="field-value-row">
+                    <code class="field-value" id="mockUsername">ops@acmecorp.io</code>
+                    <button type="button" class="icon-btn" id="copyUserBtn" aria-label="Copy username" title="Copy (Win+V excluded)">
+                      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" />
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Password -->
+                <div class="detail-field">
+                  <div class="field-label-row">
+                    <span class="field-label">PASSWORD</span>
+                    <span class="strength-pill" id="mockEntropy">128-bit &middot; Strong</span>
+                  </div>
+                  <div class="field-value-row">
+                    <code class="field-value password-dots" id="mockPassword">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</code>
+                    <div class="field-btns">
+                      <button type="button" class="icon-btn" id="togglePassBtn" aria-label="Reveal or mask password" title="Toggle visibility">
+                        <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                          <circle cx="12" cy="12" r="3" />
+                        </svg>
+                      </button>
+                      <button type="button" class="icon-btn" id="copyPassBtn" aria-label="Copy password" title="Copy (Win+V excluded)">
+                        <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <rect x="9" y="9" width="13" height="13" rx="2" />
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Live Ticking TOTP 2FA -->
+                <div class="detail-field totp-field">
+                  <div class="field-label-row">
+                    <span class="field-label">ONE-TIME PASSWORD (TOTP)</span>
+                    <span class="totp-timer-text" id="totpSecondsText">24s</span>
+                  </div>
+                  <div class="totp-row">
+                    <div class="totp-left">
+                      <code class="totp-code" id="totpCode">482 917</code>
+                      <svg class="totp-ring" viewBox="0 0 32 32" aria-hidden="true">
+                        <circle class="totp-track" cx="16" cy="16" r="13"></circle>
+                        <circle class="totp-arc" id="totpArc" cx="16" cy="16" r="13" stroke-dasharray="81.68" stroke-dashoffset="0"></circle>
+                      </svg>
+                    </div>
+                    <button type="button" class="icon-btn" id="copyTotpBtn" aria-label="Copy TOTP code" title="Copy 2FA code">
+                      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" />
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Encrypted Attachment -->
+                <div class="detail-field attachment-field">
+                  <div class="field-label">ENCRYPTED ATTACHMENT</div>
+                  <div class="attachment-card">
+                    <div class="attach-icon" aria-hidden="true">
+                      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                        <polyline points="14 2 14 8 20 8" />
+                      </svg>
+                    </div>
+                    <div class="attach-info">
+                      <div class="attach-name" id="mockAttachment">aws-recovery-codes.pdf.vgblob</div>
+                      <div class="attach-meta" id="mockAttachmentMeta">42 KB &middot; AES-256-GCM Encrypted</div>
+                    </div>
+                    <span class="attach-lock">Locked</span>
+                  </div>
+                </div>
+
+                <!-- Interactive toast inside mockup -->
+                <div class="mock-toast" id="mockToast" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- App Footer Status Bar -->
+            <div class="app-statusbar">
+              <span>2SKD + Argon2id Unlocked</span>
+              <span>Win+V Clipboard Shield Active</span>
+              <span>Win+L Auto-Lock Armed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why VaultGuard Beats 1Password & RoboForm (6-Card Feature Grid) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ENGINEERED FOR WINDOWS POWER USERS &amp; TEAMS</span>
+          <h2 class="section-title">Why VaultGuard Beats 1Password &amp; RoboForm</h2>
+          <p class="section-subtitle">
+            Cloud-first wrappers trade away local ownership, OS-level defenses, and fair pricing.
+            VaultGuard is built from the metal up for Windows security, speed, and cryptographic sovereignty.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <!-- Card 1 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Dual-Key 2SKD + Printable Emergency Kit PDF</h3>
+            <p>
+              Combines your Master Password with a 135-bit cryptographically random Secret Key via Argon2id + HKDF.
+              Generates a clean, offline printable Paper Emergency Kit PDF so a lost laptop never means lost access.
+            </p>
+            <ul class="feature-points">
+              <li>Offline-brute-force resistant dual-key model</li>
+              <li>QR-ready paper recovery kit generated locally</li>
+            </ul>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Windows-Native OS Hardening</h3>
+            <p>
+              Purpose-built Win32 security controls that cross-platform Electron apps skip. Protects secrets
+              even while your vault is unlocked on a workstation.
+            </p>
+            <ul class="feature-points">
+              <li><code>Win+V</code> &amp; Cloud Clipboard exclusion flags</li>
+              <li>Anti-Screen-Capture Shield &amp; instant <code>Win+L</code> lock</li>
+            </ul>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Global Quick-Access &amp; Target-Verified Auto-Type</h3>
+            <p>
+              Hit <code>Ctrl+Shift+Space</code> anywhere in Windows to search and fill native desktop apps,
+              PowerShell/SSH terminals, VPN clients, and RDP windows—without touching the clipboard.
+            </p>
+            <ul class="feature-points">
+              <li>Verifies foreground window identity before typing</li>
+              <li>Aborts instantly if focus changes mid-sequence</li>
+            </ul>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="4" />
+                <line x1="21.17" y1="8" x2="12" y2="8" />
+                <line x1="3.95" y1="6.06" x2="8.54" y2="14" />
+                <line x1="10.88" y1="21.94" x2="15.46" y2="14" />
+              </svg>
+            </div>
+            <h3>Chrome &amp; Edge MV3 Autofill Extension</h3>
+            <p>
+              Seamless browser autofill engineered against hostile web pages and local port sniffers.
+              Communicates strictly over OS Native Messaging with zero open TCP ports.
+            </p>
+            <ul class="feature-points">
+              <li>Closed Shadow DOM blocks DOM-scraping scripts</li>
+              <li>Strict eTLD+1 phishing-resistant origin matching</li>
+            </ul>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M12 12v4m-2-2h4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>BYOS Encrypted Sync (No Vendor Lock-In)</h3>
+            <p>
+              Bring Your Own Storage. Sync authenticated AES-256-GCM encrypted vault blobs through OneDrive,
+              Dropbox, Syncthing, local NAS, or S3 / Cloudflare R2—never a mandatory vendor server.
+            </p>
+            <ul class="feature-points">
+              <li>Atomic conflict-safe encrypted delta sync</li>
+              <li>Works 100% air-gapped or multi-device</li>
+            </ul>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="12" y1="19" x2="20" y2="19" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Zero-<code>.env</code> CLI (<code>vg run</code>) + SMB Compliance PDF</h3>
+            <p>
+              Inject API keys straight into subprocess memory with <code>vg run -- npm start</code>—no plaintext
+              <code>.env</code> files left on disk. Export Watchtower Compliance PDFs for SOC 2 &amp; cyber insurance.
+            </p>
+            <ul class="feature-points">
+              <li>Process-scoped secret injection for DevOps</li>
+              <li>Audit-ready Watchtower PDF reports in one click</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Comparison Table -->
+    <section class="section section-alt" id="compare">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SIDE-BY-SIDE COMPARISON</span>
+          <h2 class="section-title">VaultGuard vs. 1Password 8 vs. RoboForm</h2>
+          <p class="section-subtitle">
+            See why developers, privacy-first individuals, and Windows IT teams are switching away from
+            cloud-mandatory subscriptions.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="compare-filters" role="tablist" aria-label="Filter comparison features">
+          <button type="button" class="filter-pill active" role="tab" aria-selected="true" data-compare-filter="all">All Capabilities (10)</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-compare-filter="ownership">Ownership &amp; Pricing</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-compare-filter="windows">Windows Hardening</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-compare-filter="pro">Dev &amp; SMB</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-feature">Security &amp; Workflow Capability</th>
+                <th scope="col" class="col-vg">
+                  <div class="th-vg">
+                    <img src="assets/vaultguard-icon.png" alt="" width="22" height="22" />
+                    <span>VaultGuard</span>
+                    <span class="winner-tag">Best Value</span>
+                  </div>
+                </th>
+                <th scope="col">1Password 8</th>
+                <th scope="col">RoboForm</th>
+              </tr>
+            </thead>
+            <tbody id="compareTableBody">
+              <tr data-category="ownership">
+                <td>
+                  <strong>Local-First Vaults</strong>
+                  <span class="td-note">Full offline vault ownership without mandatory vendor cloud</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Full Local Vault</span></td>
+                <td><span class="cmp-no">&#10005; Cloud Mandatory</span></td>
+                <td><span class="cmp-partial">~ Legacy / Limited</span></td>
+              </tr>
+              <tr data-category="ownership">
+                <td>
+                  <strong>One-Time Lifetime Pricing</strong>
+                  <span class="td-note">Pay once, keep forever—zero recurring rent for individuals</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; $0 Free / $49 Once</span></td>
+                <td><span class="cmp-no">&#10005; $35.88+/yr Forever</span></td>
+                <td><span class="cmp-no">&#10005; $23.88+/yr Forever</span></td>
+              </tr>
+              <tr data-category="windows">
+                <td>
+                  <strong>Dual-Key 2SKD + Printable Emergency Kit PDF</strong>
+                  <span class="td-note">135-bit Secret Key + Master Password &amp; offline paper kit</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Included Free</span></td>
+                <td><span class="cmp-yes">&#10003; Included</span></td>
+                <td><span class="cmp-no">&#10005; Single-Key Only</span></td>
+              </tr>
+              <tr data-category="windows">
+                <td>
+                  <strong><code>Win+V</code> &amp; Cloud Clipboard Exclusion</strong>
+                  <span class="td-note">Prevents Windows clipboard history &amp; sync from storing passwords</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Native Win32 Flags</span></td>
+                <td><span class="cmp-partial">~ Basic Timer Clear</span></td>
+                <td><span class="cmp-no">&#10005; Not Excluded</span></td>
+              </tr>
+              <tr data-category="windows">
+                <td>
+                  <strong>Anti-Screen-Capture Shield</strong>
+                  <span class="td-note">OS display affinity blocks screen scrapers &amp; recording malware</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Built-In Toggle</span></td>
+                <td><span class="cmp-no">&#10005; Not Supported</span></td>
+                <td><span class="cmp-no">&#10005; Not Supported</span></td>
+              </tr>
+              <tr data-category="windows">
+                <td>
+                  <strong>Native Desktop Auto-Type (RDP / Terminals / Win32)</strong>
+                  <span class="td-note">Target-verified keystroke injection via <code>Ctrl+Shift+Space</code></span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Target-Verified</span></td>
+                <td><span class="cmp-partial">~ Universal Autofill</span></td>
+                <td><span class="cmp-partial">~ Basic Win32</span></td>
+              </tr>
+              <tr data-category="pro">
+                <td>
+                  <strong>Zero-<code>.env</code> Developer CLI (<code>vg run</code>)</strong>
+                  <span class="td-note">Injects secrets into subprocess memory without plaintext files</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Local Offline CLI</span></td>
+                <td><span class="cmp-partial">~ Cloud-Connected CLI</span></td>
+                <td><span class="cmp-no">&#10005; No Developer CLI</span></td>
+              </tr>
+              <tr data-category="ownership">
+                <td>
+                  <strong>BYOS Encrypted Sync (OneDrive, NAS, S3/R2)</strong>
+                  <span class="td-note">Sync encrypted blobs via storage you control</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; 5+ BYOS Backends</span></td>
+                <td><span class="cmp-no">&#10005; Vendor Cloud Only</span></td>
+                <td><span class="cmp-no">&#10005; Vendor Cloud Only</span></td>
+              </tr>
+              <tr data-category="pro">
+                <td>
+                  <strong>SMB SOC 2 &amp; Cyber-Insurance Compliance PDF</strong>
+                  <span class="td-note">Exportable Watchtower hygiene report for auditors &amp; insurers</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; Flat $249/yr (25 Seats)</span></td>
+                <td><span class="cmp-partial">~ $7.99/seat/mo (~$2,397/yr)</span></td>
+                <td><span class="cmp-partial">~ Per-Seat Add-on</span></td>
+              </tr>
+              <tr data-category="ownership">
+                <td>
+                  <strong>Offline Ed25519 Licensing &amp; Zero Telemetry</strong>
+                  <span class="td-note">Cryptographic license check with zero phone-home tracking</span>
+                </td>
+                <td class="col-vg"><span class="cmp-yes">&#10003; 100% Offline</span></td>
+                <td><span class="cmp-no">&#10005; Cloud Account Auth</span></td>
+                <td><span class="cmp-no">&#10005; Online Activation</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zero-Knowledge Security Architecture Explainer -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CRYPTOGRAPHIC ARCHITECTURE &amp; AUDIT PROOF</span>
+          <h2 class="section-title">Zero-Knowledge Key Hierarchy, Audited End-to-End</h2>
+          <p class="section-subtitle">
+            Every byte written to disk or synced to your storage is authenticated with AES-256-GCM.
+            Your Master Password and 135-bit Secret Key never leave your machine.
+          </p>
+        </div>
+
+        <!-- Visual Key Hierarchy Diagram -->
+        <div class="arch-diagram" aria-label="VaultGuard Cryptographic Key Hierarchy">
+          <div class="arch-stage">
+            <div class="arch-inputs">
+              <div class="arch-node node-input">
+                <span class="node-tag">USER FACTOR</span>
+                <strong>Master Password</strong>
+                <span class="node-spec">Never stored &middot; Zeroized after KDF</span>
+              </div>
+              <div class="arch-plus" aria-hidden="true">+</div>
+              <div class="arch-node node-input">
+                <span class="node-tag">DEVICE / PAPER FACTOR</span>
+                <strong>135-bit Secret Key (2SKD)</strong>
+                <span class="node-spec">CSPRNG &middot; Printed on Emergency Kit PDF</span>
+              </div>
+            </div>
+
+            <div class="arch-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14m0 0l-5-5m5 5l5-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="arch-node node-kdf">
+              <span class="node-tag">MEMORY-HARD KEY DERIVATION</span>
+              <strong>Argon2id + HKDF-SHA256</strong>
+              <span class="node-spec">64 MiB memory &middot; 3 iterations &middot; Domain-separated salt &amp; info context</span>
+            </div>
+
+            <div class="arch-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14m0 0l-5-5m5 5l5-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="arch-chain">
+              <div class="arch-node node-key">
+                <span class="node-tag">LAYER 1</span>
+                <strong>Account Unlock Key (AUK)</strong>
+                <span class="node-spec">256-bit key-wrapping key</span>
+              </div>
+
+              <div class="arch-arrow-h" aria-hidden="true">&rarr;</div>
+
+              <div class="arch-node node-key">
+                <span class="node-tag">LAYER 2</span>
+                <strong>Master Key (MK)</strong>
+                <span class="node-spec">Unwrapped in protected RAM</span>
+              </div>
+
+              <div class="arch-arrow-h" aria-hidden="true">&rarr;</div>
+
+              <div class="arch-node node-key">
+                <span class="node-tag">LAYER 3</span>
+                <strong>Per-Vault AES-256-GCM Keys</strong>
+                <span class="node-spec">Isolated key per personal/team vault</span>
+              </div>
+            </div>
+
+            <div class="arch-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14m0 0l-5-5m5 5l5-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="arch-outputs">
+              <div class="arch-node node-storage">
+                <span class="node-tag">LOCAL AT REST</span>
+                <strong>Encrypted SQLite Vault</strong>
+                <span class="node-spec">Per-record AEAD nonces &amp; AAD binding</span>
+              </div>
+              <div class="arch-node node-storage">
+                <span class="node-tag">OPTIONAL BYOS SYNC</span>
+                <strong>BYOS Ciphertext Blobs</strong>
+                <span class="node-spec">OneDrive &middot; Dropbox &middot; NAS &middot; S3 / R2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Security Audit Highlights -->
+        <div class="audit-grid">
+          <div class="audit-card">
+            <div class="audit-stat">3</div>
+            <h3>Specialist Security Audits</h3>
+            <p>
+              Independent review tracks across Cryptography &amp; KDF design, Windows OS Internals (memory, clipboard,
+              display affinity), and MV3 Browser Extension isolation.
+            </p>
+          </div>
+          <div class="audit-card">
+            <div class="audit-stat">79</div>
+            <h3>Findings Audited &amp; Hardened</h3>
+            <p>
+              Two full 3-specialist penetration tests remediating every finding—from BYOS sync rollback/SSRF,
+              TPM/NGC Windows Hello binding, and IPC/CLI hardening to MV3 extension &amp; installer defenses.
+            </p>
+          </div>
+          <div class="audit-card">
+            <div class="audit-stat">43</div>
+            <h3>Automated Security &amp; E2E Tests</h3>
+            <p>
+              Continuous adversarial test suite validating tamper-resistance, AAD cross-vault swap attacks,
+              Ed25519 offline licenses, BYOS SigV4 sync, phishing subdomain spoofing, and UI rendering on every build.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30-Second Migration Section -->
+    <section class="section section-alt" id="migrate">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ZERO-FRICTION SWITCH</span>
+          <h2 class="section-title">Migrate in 30 Seconds. Keep Every Login &amp; 2FA Secret.</h2>
+          <p class="section-subtitle">
+            Bring your entire vault from 1Password, RoboForm, Bitwarden, Chrome, or Edge locally—without
+            uploading your CSV to any cloud converter.
+          </p>
+        </div>
+
+        <div class="source-pills" aria-label="Supported import sources">
+          <span class="source-pill">1Password (.csv)</span>
+          <span class="source-pill">RoboForm (.csv)</span>
+          <span class="source-pill">Bitwarden (.csv)</span>
+          <span class="source-pill">Chrome &amp; Edge (.csv)</span>
+          <span class="source-pill">VaultGuard (.vgvault)</span>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3>Export Your Current Vault</h3>
+            <p>
+              Download a standard CSV export from 1Password, RoboForm, Bitwarden, or your browser's built-in
+              password manager.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3>Drop Into Offline Importer</h3>
+            <p>
+              VaultGuard auto-detects the format, maps URLs, usernames, passwords, TOTP seeds, and folders, and
+              encrypts everything locally under your 2SKD vault key.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3>Auto-Shred &amp; Watchtower Audit</h3>
+            <p>
+              Securely wipe the plaintext export file with one click, print your Paper Emergency Kit PDF, and
+              review your instant Watchtower security score.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">HONEST, TRANSPARENT PRICING</span>
+          <h2 class="section-title">Stop Paying Yearly Rent for Your Own Passwords</h2>
+          <p class="section-subtitle">
+            Start free forever on your desktop, upgrade once for lifetime Pro features, or equip your entire
+            team with flat-rate SMB compliance.
+          </p>
+        </div>
+
+        <!-- Pricing Mode Toggle -->
+        <div class="pricing-toggle-wrap">
+          <div class="pricing-toggle" role="tablist" aria-label="Pricing mode selector">
+            <button
+              type="button"
+              class="toggle-btn active"
+              id="toggleIndividual"
+              role="tab"
+              aria-selected="true"
+              data-pricing-mode="individual"
+            >
+              Individuals <span class="toggle-sub">One-Time Lifetime</span>
+            </button>
+            <button
+              type="button"
+              class="toggle-btn"
+              id="toggleSmb"
+              role="tab"
+              aria-selected="false"
+              data-pricing-mode="smb"
+            >
+              SMBs &amp; Teams <span class="toggle-sub">Flat-Rate 25 Seats</span>
+            </button>
+          </div>
+          <div class="savings-banner" id="savingsBanner" aria-live="polite">
+            <span class="savings-badge">5-YEAR SAVINGS</span>
+            <span id="savingsText">
+              Pay <strong>$49 once</strong> instead of <strong>$180+</strong> in 1Password Individual subscriptions—save $131+ with zero recurring billing.
+            </span>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Cards -->
+        <div class="pricing-grid" id="pricingGrid" data-mode="individual">
+          <!-- Tier 1: Free Personal Local -->
+          <article class="price-card" data-tier="free">
+            <div class="price-header">
+              <div class="tier-label">Personal Starter</div>
+              <h3>Free Personal Local</h3>
+              <p class="tier-desc">Complete zero-knowledge Windows vault with zero upsell nags or item limits.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span><span class="number">0</span>
+              <span class="period">forever</span>
+            </div>
+            <a href="#download" class="btn btn-secondary btn-block" data-download-trigger="installer">
+              Download Free
+            </a>
+            <ul class="price-features">
+              <li>Unlimited local encrypted logins, notes &amp; cards</li>
+              <li>Dual-Key 2SKD + Printable Paper Emergency Kit PDF</li>
+              <li>Built-in TOTP 2FA authenticator</li>
+              <li>Watchtower password health &amp; breach audit</li>
+              <li>Chrome &amp; Edge MV3 autofill extension</li>
+              <li><code>Win+V</code> clipboard exclusion &amp; Capture Shield</li>
+              <li>1-click CSV migration (1Password, RoboForm, Bitwarden)</li>
+            </ul>
+          </article>
+
+          <!-- Tier 2: Pro Personal Lifetime -->
+          <article class="price-card featured" data-tier="pro">
+            <div class="popular-badge" id="proBadge">Most Popular &middot; Pay Once</div>
+            <div class="price-header">
+              <div class="tier-label">Power Users &amp; Developers</div>
+              <h3>Pro Personal Lifetime</h3>
+              <p class="tier-desc">One-time purchase. Unlimited BYOS sync, Auto-Type, Windows Hello &amp; Developer CLI.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span><span class="number">49</span>
+              <span class="period">one-time &middot; lifetime updates</span>
+            </div>
+            <a href="#download" class="btn btn-primary btn-block" data-download-trigger="pro">
+              Get Pro Lifetime — $49
+            </a>
+            <ul class="price-features">
+              <li><strong>Everything in Free Personal Local</strong></li>
+              <li>BYOS Encrypted Sync (OneDrive, Dropbox, NAS, S3/R2)</li>
+              <li>Encrypted File Attachments (AES-256-GCM blobs)</li>
+              <li>Global Quick-Access (<code>Ctrl+Shift+Space</code>) &amp; Auto-Type</li>
+              <li>Windows Hello fingerprint / PIN biometric unlock</li>
+              <li>Zero-<code>.env</code> Developer CLI (<code>vg run</code>)</li>
+              <li>Offline Ed25519 signed license key &amp; lifetime updates</li>
+            </ul>
+          </article>
+
+          <!-- Tier 3: SMB Team Pack -->
+          <article class="price-card" data-tier="smb">
+            <div class="popular-badge smb-badge" id="smbBadge">Best for Teams &middot; Up to 25 Seats</div>
+            <div class="price-header">
+              <div class="tier-label">IT &amp; Security Teams</div>
+              <h3>SMB Team Pack</h3>
+              <p class="tier-desc">Flat team pricing under $0.83/seat/mo with audit-ready compliance PDFs &amp; offline seats.</p>
+            </div>
+            <div class="price-amount">
+              <span class="currency">$</span><span class="number">249</span>
+              <span class="period">/year flat &middot; up to 25 seats</span>
+            </div>
+            <a href="#download" class="btn btn-secondary btn-block" id="smbCtaBtn" data-download-trigger="smb">
+              Start SMB Team Pack
+            </a>
+            <ul class="price-features">
+              <li><strong>Everything in Pro Personal Lifetime</strong></li>
+              <li>Exportable SOC 2 &amp; Cyber-Insurance Watchtower PDF Reports</li>
+              <li>Multi-Vault Team BYOS / S3 / Cloudflare R2 Sync</li>
+              <li>Offline Ed25519 Seat Licenses (zero cloud SaaS tracking)</li>
+              <li>Silent Intune / GPO MSI deployment (<code>msiexec /i ... /qn</code>, zero UAC)</li>
+              <li>Role-separated shared vaults &amp; Emergency Kit templates</li>
+              <li>Priority engineering support</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Quick Setup Section -->
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">READY IN UNDER 60 SECONDS</span>
+          <h2 class="section-title">Download VaultGuard for Windows</h2>
+          <p class="section-subtitle">
+            Clean native binaries with reproducible SHA-256 checksums. No account sign-up required to download or run.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <div class="download-card primary-dl">
+            <div class="dl-head">
+              <span class="dl-tag">RECOMMENDED &middot; WIN 10/11 X64</span>
+              <h3>Windows Desktop Installer</h3>
+              <p>Includes VaultGuard Desktop, Native Messaging host for Chrome/Edge, and the <code>vg</code> CLI.</p>
+            </div>
+            <div class="dl-meta">
+              <span>Version 1.1.0</span>
+              <span>&middot;</span>
+              <span>128.5 MB</span>
+              <span>&middot;</span>
+              <span>Self-Contained x64 MSI</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" data-download-trigger="installer">
+              Download VaultGuard-Setup-1.1.0.msi
+            </button>
+          </div>
+
+          <div class="download-card">
+            <div class="dl-head">
+              <span class="dl-tag">AIR-GAPPED &amp; ZERO-INSTALL</span>
+              <h3>Portable ZIP Archive</h3>
+              <p>Extract and run VaultGuard without installing. Local vault database is stored under owner-only <code>%LocalAppData%\VaultGuard</code>.</p>
+            </div>
+            <div class="dl-meta">
+              <span>Version 1.1.0</span>
+              <span>&middot;</span>
+              <span>156.5 MB</span>
+              <span>&middot;</span>
+              <span>Self-Contained ZIP</span>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block" data-download-trigger="portable">
+              Download VaultGuard-1.1.0-win-x64-portable.zip
+            </button>
+          </div>
+
+          <div class="download-card">
+            <div class="dl-head">
+              <span class="dl-tag">MANIFEST V3 EXTENSION</span>
+              <h3>Chrome &amp; Edge Autofill</h3>
+              <p>Closed Shadow DOM overlay with phishing-resistant eTLD+1 matching and Native Messaging IPC.</p>
+            </div>
+            <div class="dl-meta">
+              <span>MV3 Package</span>
+              <span>&middot;</span>
+              <span>Chrome &amp; Edge</span>
+              <span>&middot;</span>
+              <span>Zero Open Ports</span>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block" data-download-trigger="extension">
+              Install Browser Extension
+            </button>
+          </div>
+        </div>
+
+        <!-- SHA-256 Verification Snippet -->
+        <div class="verify-box">
+          <div class="verify-head">
+            <div>
+              <h4>Verify Integrity with SHA-256 (PowerShell)</h4>
+              <p>Confirm your downloaded binary matches the official release hash before installing.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="copyShaBtn">
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copyShaLabel">Copy Verification Command</span>
+            </button>
+          </div>
+          <pre class="code-block" id="shaSnippet"><code>Get-FileHash .\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256
+# Expected SHA-256 (v1.1.0 from dist\SHA256SUMS.txt):
+# 0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive FAQ Accordion -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-kicker">QUESTIONS &amp; ANSWERS</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Straight answers for individuals, developers, and IT security administrators.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>What happens if I lose my laptop or forget my Master Password?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Because VaultGuard is 100% zero-knowledge, nobody—including us—can reset your password. During setup,
+                VaultGuard generates a printable <strong>Paper Emergency Kit PDF</strong> containing your 135-bit Secret
+                Key (and QR code) plus a dedicated line to write down a password hint or offline backup. Combined with
+                optional BYOS sync (OneDrive, NAS, or S3), restoring on a new Windows PC takes less than a minute.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How does sync work across multiple PCs without a vendor cloud?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                VaultGuard uses <strong>BYOS (Bring Your Own Storage)</strong>. Point VaultGuard at a synced OneDrive,
+                Dropbox, Syncthing, local NAS folder, or an S3 / Cloudflare R2 bucket. Every vault delta and attachment
+                is encrypted locally with AES-256-GCM before it touches the sync folder, so your storage provider only
+                ever sees authenticated ciphertext.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How can Pro Personal Lifetime be a $49 one-time purchase?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Cloud-first password managers charge perpetual rent because they run multi-region SaaS infrastructure
+                for every user. Because VaultGuard runs locally on your Windows hardware and lets you bring your own
+                storage, our ongoing hosting cost per Pro user is effectively zero—letting us offer honest one-time
+                lifetime pricing while SMB Team Packs fund long-term enterprise features.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Does the Chrome &amp; Edge extension open a local web server or TCP port?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                <strong>No.</strong> Unlike some desktop password managers that expose a localhost HTTP/WebSocket port,
+                VaultGuard communicates strictly over Chromium's OS-enforced <strong>Native Messaging IPC</strong>.
+                Its autofill UI mounts inside a <strong>Closed Shadow DOM</strong> and enforces strict eTLD+1 domain
+                verification to resist phishing lookalike sites.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How does VaultGuard defend against clipboard sniffers and screen capture?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Every copied secret sets Windows' native <code>ExcludeClipboardContentFromMonitorProcessing</code> and
+                <code>CanIncludeInClipboardHistory</code> flags so passwords never land in <code>Win+V</code> history
+                or Windows Cloud Clipboard, then auto-clears on a timer. The <strong>Anti-Screen-Capture Shield</strong>
+                uses <code>SetWindowDisplayAffinity</code> to black out the VaultGuard window in screen shares and
+                capture tools, and <code>Win+L</code> instantly locks the vault and zeroizes keys from RAM.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How does the Zero-<code>.env</code> Developer CLI (<code>vg run</code>) work?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                Instead of leaving plaintext API keys in <code>.env</code> files where accidental commits or infostealers
+                can harvest them, map vault references in a safe template and run
+                <code>vg run -- npm start</code> (or Python, .NET, Docker, Terraform). VaultGuard resolves secrets from
+                your unlocked local vault directly into the child process's memory—zero secrets ever touch disk.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>What do SMBs get for SOC 2 and cyber-insurance compliance?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                The <strong>SMB Team Pack ($249/year flat for up to 25 seats)</strong> includes one-click exportable
+                <strong>Watchtower Compliance PDF Reports</strong> summarizing overall vault health scores, password
+                entropy distribution, 2FA adoption, reused/weak credential counts, and zero-breach status—formatted
+                specifically for SOC 2 auditors and cyber-insurance questionnaires.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Is there any telemetry, analytics, or online license check-in?</span>
+              <span class="faq-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>
+                None. VaultGuard contains zero analytics SDKs, zero usage tracking, and zero background license servers.
+                Pro and SMB licenses are verified mathematically offline using <strong>Ed25519 digital signatures</strong>.
+                Network access is only ever used if you explicitly configure BYOS S3/R2 sync or trigger an opt-in
+                k-anonymity breach check.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Conversion Banner -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Take Back Ownership of Your Digital Vault Today.</h2>
+            <p>
+              Install VaultGuard in 60 seconds. Import from 1Password or RoboForm offline. Zero forced cloud.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="#download" class="btn btn-primary btn-lg" data-download-trigger="installer">Download Free for Windows</a>
+            <a href="#pricing" class="btn btn-secondary btn-lg">View Lifetime Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/vaultguard-icon.png" alt="VaultGuard Logo" class="brand-logo" width="32" height="32" />
+          <span class="brand-name">VaultGuard</span>
+        </a>
+        <p>
+          Zero-knowledge, local-first password &amp; secrets manager engineered for Windows.
+          Built with Argon2id, AES-256-GCM, 2SKD, and offline Ed25519 licensing.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Windows Features</a>
+        <a href="#compare">vs 1Password &amp; RoboForm</a>
+        <a href="#migrate">30-Second Migration</a>
+        <a href="#pricing">Lifetime &amp; SMB Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Security</h4>
+        <a href="#security">2SKD Key Hierarchy</a>
+        <a href="#security">42-Finding Audit Summary</a>
+        <a href="#download">SHA-256 Verification</a>
+        <a href="#faq">Zero-Telemetry Pledge</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Downloads</h4>
+        <a href="#download" data-download-trigger="installer">Windows Installer (x64)</a>
+        <a href="#download" data-download-trigger="portable">Portable ZIP</a>
+        <a href="#download" data-download-trigger="extension">Chrome &amp; Edge MV3</a>
+        <a href="#features">Developer CLI (<code>vg</code>)</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 HasadyaTech (Raed Hasadya). All rights reserved.</span>
+      <span class="footer-legal-links">
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="refunds.html">Refund Policy</a> &middot;
+        <a href="latest.json">Signed Update Manifest</a>
+      </span>
+      <span class="footer-pledge">Zero Telemetry &middot; Zero Open TCP Ports &middot; Local-First by Design</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Download & Quick-Setup Modal -->
+  <div class="modal-backdrop" id="downloadModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close download modal">&times;</button>
+      <div class="modal-head">
+        <img src="assets/vaultguard-icon.png" alt="" width="40" height="40" />
+        <div>
+          <span class="modal-kicker" id="modalKicker">WINDOWS 10 &amp; 11 (X64)</span>
+          <h3 id="modalTitle">VaultGuard Installer Ready</h3>
+        </div>
+      </div>
+
+      <p class="modal-desc" id="modalDesc">
+        Your release package details and offline SHA-256 checksum are ready below.
+      </p>
+
+      <div class="modal-file-box">
+        <div class="modal-file-row">
+          <strong id="modalFilename">VaultGuard-Setup-1.1.0.msi</strong>
+          <span class="modal-size" id="modalFilesize">136.7 MB</span>
+        </div>
+        <div class="modal-hash">
+          <span>SHA-256:</span>
+          <code id="modalHash">0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb</code>
+        </div>
+      </div>
+
+      <ol class="modal-steps" id="modalSteps">
+        <li>Verify the package SHA-256 hash against official <code>SHA256SUMS.txt</code> before running.</li>
+        <li>Save &amp; print your offline <strong>Paper Emergency Kit PDF</strong> during first-run setup.</li>
+        <li>Import your 1Password, RoboForm, Bitwarden, or browser CSV in 30 seconds.</li>
+      </ol>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modalCopyHashBtn">Copy PowerShell Verify Cmd</button>
+        <button type="button" class="btn btn-secondary" id="modalDoneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

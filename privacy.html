@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests;" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Privacy Policy — VaultGuard Zero-Knowledge Password Manager</title>
+  <meta name="description" content="VaultGuard Privacy Policy covering the Windows desktop app, Chrome/Edge MV3 autofill extension, zero-knowledge architecture, optional HIBP k-anonymity, BYOS sync, and offline licensing." />
+  <meta name="theme-color" content="#070C17" />
+  <link rel="icon" type="image/png" href="assets/vaultguard-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="VaultGuard Home">
+        <img src="assets/vaultguard-icon.png" alt="VaultGuard Shield Logo" class="brand-logo" width="36" height="36" />
+        <span class="brand-name">VaultGuard</span>
+        <span class="brand-tag">Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refunds.html">Refunds</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#download" class="btn btn-primary btn-sm">Download Free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="legal-page">
+    <div class="container legal-container">
+      <div class="legal-header">
+        <span class="section-kicker">ZERO-KNOWLEDGE &amp; ZERO-TELEMETRY PLEDGE</span>
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Effective Date: December 2026 &middot; Published by HasadyaTech (owned by Raed Hasadya) &middot; Applies to VaultGuard Desktop (Windows), VaultGuard CLI (<code>vg</code>), VaultGuard Chrome/Edge MV3 Extension, and vaultguard.app</p>
+      </div>
+
+      <article class="legal-card">
+        <h2>1. Core Privacy Principle: We Never See Your Vault</h2>
+        <p>
+          VaultGuard is a <strong>local-first, zero-knowledge</strong> password manager. Your Master Password,
+          135-bit Secret Key, Vault Master Key, logins, TOTP secrets, secure notes, payment cards, and encrypted
+          attachments are encrypted locally on your Windows device using <strong>Argon2id + HKDF-SHA256 + AES-256-GCM</strong>.
+        </p>
+        <ul>
+          <li>VaultGuard operates <strong>zero central vault servers</strong> and cannot read, recover, or reset your vault.</li>
+          <li>VaultGuard contains <strong>zero telemetry, zero analytics SDKs, zero crash-reporting trackers, and zero ad scripts</strong>.</li>
+          <li>Pro Lifetime and SMB Team licenses are verified <strong>100% offline</strong> using RFC 8032 Ed25519 digital signatures &mdash; no license check-in or phone-home requests are sent.</li>
+        </ul>
+
+        <h2>2. Chrome &amp; Edge MV3 Browser Extension Privacy Disclosure</h2>
+        <p>
+          The VaultGuard Autofill extension for Google Chrome and Microsoft Edge requests only the minimum browser permissions required to autofill credentials locally:
+        </p>
+        <ul>
+          <li><strong><code>nativeMessaging</code>:</strong> Communicates strictly with the local VaultGuard Windows application over an OS-authenticated, per-user Named Pipe (zero open TCP/localhost ports). No credential or browsing history is transmitted to any external server.</li>
+          <li><strong><code>tabs</code> &amp; <code>activeTab</code>:</strong> Reads the active tab's origin (scheme + domain + port) solely to match stored logins using strict eTLD+1 matching and prevent phishing autofill on mismatched domains.</li>
+          <li><strong>No remote code, no browsing telemetry, no cloud sync:</strong> The extension never transmits visited URLs, form inputs, or passwords to any remote server.</li>
+        </ul>
+
+        <h2>3. Optional User-Initiated Network Features</h2>
+        <p>VaultGuard remains completely offline by default. Network connections occur <strong>only</strong> when you explicitly invoke one of three optional features:</p>
+        <ul>
+          <li><strong>Optional Have I Been Pwned (HIBP) Breach Check:</strong> Uses strict k-anonymity &mdash; only the first 5 hexadecimal characters of a password's SHA-1 hash are sent over HTTPS to <code>api.pwnedpasswords.com</code>. Full hashes and plaintext passwords never leave your computer.</li>
+          <li><strong>Optional BYOS (Bring Your Own Storage) Sync:</strong> If you configure S3/Cloudflare R2 or a synced folder (OneDrive, Dropbox, Syncthing, NAS), VaultGuard writes only locally encrypted AES-256-GCM <code>.vgenc</code> blobs directly to your chosen storage provider. HasadyaTech never receives your storage credentials or blobs.</li>
+          <li><strong>Optional Update Check:</strong> When you click <em>Check for Updates</em> in Settings, VaultGuard fetches a static, Ed25519-signed <code>latest.json</code> file over HTTPS without sending device IDs, license keys, or user identifiers.</li>
+        </ul>
+
+        <h2>4. Purchase &amp; License Fulfillment Data</h2>
+        <p>
+          When you purchase a Pro Lifetime or SMB Team license, checkout and payment processing are handled by our Merchant of Record (such as Lemon Squeezy). We receive only the minimum order metadata required to issue your offline Ed25519 license key: your name or company name, email address, order reference, plan tier, and seat count. We never receive or store credit card numbers.
+        </p>
+
+        <h2>5. Data Retention &amp; Contact</h2>
+        <p>
+          Order records used for license re-delivery and refund compliance are retained only as required for tax and customer support purposes. You may request deletion of your support correspondence or order contact details at any time by contacting <strong>support@vaultguard.app</strong>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2026 HasadyaTech (Raed Hasadya). All rights reserved.</span>
+      <span class="footer-legal-links">
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="refunds.html">Refund Policy</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

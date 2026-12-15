@@ -1,0 +1,10 @@
+{
+  "manifest": {
+    "version": "1.1.0",
+    "releaseDateUtc": "2026-12-15T15:42:29.7717103\u002B00:00",
+    "downloadUrl": "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi",
+    "sha256": "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
+    "releaseNotes": "System Tray \u002B Start with Windows, automatic BYOS background sync, Ed25519 signed update checker, and HasadyaTech WiX v5 MSI installer."
+  },
+  "signatureBase64Url": "2m5aut1iDdxdDTnOVy5CACbtS7bN2iDojCIDCzCGHFzNyWSGiUeWRB9QpMQ0fEIEA3YVw5TiDlmPBk7zHUFYAw"
+}
