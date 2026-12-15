@@ -46,7 +46,7 @@ VaultGuard is **not a prototype or MVP** — it is a complete, end-to-end commer
 | --- | --- |
 | **Windows Desktop App** (`VaultGuard.exe`) | Native C# / .NET 9 WPF dark-sapphire UI with multi-vault management, 8 item categories, live 2FA TOTP, password generator + Diceware passphrases, encrypted attachments, Watchtower health & HIBP k-anonymity breach checks, System Tray + Start with Windows, Windows Hello unlock, and `Ctrl+Shift+Space` Quick Access Auto-Type. |
 | **Dual-Key 2SKD + Paper Emergency Kit PDF** | Combines Master Password + 135-bit Secret Key (Argon2id + HKDF-SHA256) and generates a QR-ready, printable offline Emergency Kit PDF locally. |
-| **Chrome & Edge MV3 Autofill Extension** | Manifest V3 extension with Closed Shadow DOM UI, strict eTLD+1 phishing protection, live TOTP autofill, credential save prompts, and deterministic Store Extension ID (`imljjoeagfffcokljbcmmhlgcelfhfmi`). |
+| **Chrome & Edge MV3 Autofill Extension** | Manifest V3 extension with Closed Shadow DOM UI, strict eTLD+1 phishing protection, live TOTP autofill, credential save prompts, and registered Chrome Web Store ID (`ppjcljfpglhepifkjojjloilfnlgbmcg`). |
 | **OS Native Messaging Bridge** (`VaultGuard.NativeHost.exe`) | Zero open TCP/localhost ports — communicates exclusively over a per-user ACL-protected Windows Named Pipe with per-launch 256-bit CSPRNG session authentication. |
 | **Developer Secrets CLI** (`vg.exe`) | Zero-`.env` workflow (`vg status`, `vg list`, `vg get`, `vg run --item ... -- <cmd>`) that injects secrets directly into child processes while blocking dangerous env-hijack variables. |
 | **BYOS Encrypted Multi-PC Sync** | Automatic background & manual delta sync using AES-256-GCM authenticated `.vgenc` blobs over OneDrive, Dropbox, Syncthing, local NAS, or S3 / Cloudflare R2 (SigV4). |
@@ -89,7 +89,7 @@ VaultGuard is **not a prototype or MVP** — it is a complete, end-to-end commer
 Serious buyers and evaluators can test the compiled self-contained Windows x64 installer directly:
 
 - **Installer:** `VaultGuard-Setup-1.1.0.msi` *(per-user MSI, zero admin rights required, clean uninstall via Windows Settings)*
-- **SHA-256:** `0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb`
+- **SHA-256:** `2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725`
 
 ```powershell
 # Verify installer integrity before running

@@ -381,7 +381,7 @@
       desc: "Self-contained WiX Toolset MSI with VaultGuard Desktop, Chrome/Edge Native Messaging host auto-setup, and the vg developer CLI. Zero account required.",
       filename: "VaultGuard-Setup-1.1.0.msi",
       filesize: "136.7 MB",
-      hash: "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
+      hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "Get-FileHash .\\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256",
       steps: [
         "Run VaultGuard-Setup-1.1.0.msi — installs per-user with zero admin rights required.",
@@ -395,7 +395,7 @@
       desc: "Self-contained archive with VaultGuard.exe, VaultGuard.NativeHost.exe, vg.exe, Chrome/Edge MV3 extension, and register-browser-host.ps1.",
       filename: "VaultGuard-1.1.0-win-x64-portable.zip",
       filesize: "167.2 MB",
-      hash: "9681bab05dcd3a41c55703c59462094870cc96d7673e987e9aefe3c8269217ab",
+      hash: "c37d6f29cfc2fc3e21f985e90c51d87545604dbd9680c4623e9c3f84de56052b",
       verifyCmd: "Get-FileHash .\\VaultGuard-1.1.0-win-x64-portable.zip -Algorithm SHA256",
       steps: [
         "Verify the ZIP SHA-256 hash using PowerShell before extracting.",
@@ -409,10 +409,10 @@
       desc: "Closed Shadow DOM autofill with strict eTLD+1 phishing protection and OS Native Messaging IPC (zero open TCP ports).",
       filename: "VaultGuard-Extension-1.1.0-store.zip",
       filesize: "53 KB",
-      hash: "7504c45ab7ae469a287ae91406256305e78bd0c7757e692a55c90148c26417e7",
+      hash: "92eb1d3181ec1af74e7b7e766a8e2a0b2c96a6d0245d59420e61941af76fafc0",
       verifyCmd: "Get-FileHash .\\VaultGuard-Extension-1.1.0-store.zip -Algorithm SHA256",
       steps: [
-        "Install VaultGuard Desktop (registers Native Messaging Host for deterministic ID imljjoeagfffcokljbcmmhlgcelfhfmi automatically).",
+        "Install VaultGuard Desktop (registers Native Messaging Host for Chrome Web Store ID ppjcljfpglhepifkjojjloilfnlgbmcg automatically).",
         "Load extensions/chrome-edge in Chrome or Edge (or install from Store once published).",
         "Open any HTTPS login page — VaultGuard matches domains locally over the authenticated Named Pipe."
       ]
@@ -423,7 +423,7 @@
       desc: "Start with Free Personal Edition today. Paid Pro offline Ed25519 licenses are not yet on sale — email hasadyatech@gmail.com to join Early Access or inquire about licensing.",
       filename: "VaultGuard-Setup-1.1.0.msi (Free Personal Included)",
       filesize: "136.7 MB",
-      hash: "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
+      hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "Get-FileHash .\\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256",
       steps: [
         "Download and test VaultGuard Free Personal Edition locally on Windows today.",
@@ -437,7 +437,7 @@
       desc: "Designed for Windows IT teams with silent MSI deployment, Team BYOS/S3/R2 sync, and Watchtower Compliance PDF reports. Not yet on sale — email hasadyatech@gmail.com for early access or inquiries.",
       filename: "VaultGuard-Setup-1.1.0.msi (Evaluation Build)",
       filesize: "136.7 MB",
-      hash: "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
+      hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "msiexec /i VaultGuard-Setup-1.1.0.msi /qn",
       steps: [
         "Evaluate VaultGuard Desktop and silent MSI packaging locally.",

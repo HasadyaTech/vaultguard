@@ -1,10 +1,10 @@
 {
   "manifest": {
     "version": "1.1.0",
-    "releaseDateUtc": "2026-12-15T15:42:29.7717103\u002B00:00",
+    "releaseDateUtc": "2026-12-15T16:29:40.2607010\u002B00:00",
     "downloadUrl": "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi",
-    "sha256": "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
-    "releaseNotes": "System Tray \u002B Start with Windows, automatic BYOS background sync, Ed25519 signed update checker, and HasadyaTech WiX v5 MSI installer."
+    "sha256": "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
+    "releaseNotes": "Official Chrome Web Store Native Host binding, System Tray \u002B Start with Windows, BYOS auto-sync, Ed25519 signed update checker, and HasadyaTech WiX v5 MSI."
   },
-  "signatureBase64Url": "2m5aut1iDdxdDTnOVy5CACbtS7bN2iDojCIDCzCGHFzNyWSGiUeWRB9QpMQ0fEIEA3YVw5TiDlmPBk7zHUFYAw"
+  "signatureBase64Url": "MZ0-yuljDC8yVaspV6clC4se_uSt1PLUhOxhR5iShjj0qKUA8LJJad_XYUx8kxpppGZrAop1o_ZTaW_0TqXwCw"
 }
