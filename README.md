@@ -32,7 +32,7 @@
 
 ## What Is VaultGuard?
 
-**VaultGuard** is a native Windows zero-knowledge password, 2FA, and developer secrets manager engineered as a privacy-first commercial alternative to **1Password** and **RoboForm**.
+**VaultGuard** is a native Windows zero-knowledge password, 2FA, and developer secrets manager engineered as a local-first, privacy-focused commercial alternative to cloud-only subscription password managers.
 
 Unlike cloud-only Electron password managers that charge recurring per-seat rent and hold user vaults on vendor servers, VaultGuard stores every vault locally in an **Argon2id + AES-256-GCM encrypted SQLite database** with optional **BYOS (Bring Your Own Storage)** encrypted sync, native Win32 hardening, offline **Ed25519** licensing, and zero telemetry.
 
@@ -59,9 +59,9 @@ VaultGuard is **not a prototype or MVP** — it is a complete, end-to-end commer
 
 ---
 
-## Why VaultGuard Stands Out vs. 1Password & RoboForm
+## Why VaultGuard Stands Out vs. Cloud-Only & Legacy Subscription Managers
 
-| Capability | VaultGuard | 1Password | RoboForm |
+| Capability | VaultGuard | Cloud-Only Managers | Legacy Subscription Managers |
 | --- | :---: | :---: | :---: |
 | **100% Local-First (Zero Forced Cloud)** | ✅ | ❌ | ⚠️ Legacy only |
 | **Dual-Key 2SKD + Printable Emergency Kit PDF** | ✅ | ✅ | ❌ |

@@ -320,7 +320,7 @@
         addStrong("$249/year flat");
         addText(" ($0.83/seat/mo) vs ");
         addStrong("$2,397/year");
-        addText(" in 1Password Business — save ");
+        addText(" in typical cloud per-seat business plans — save ");
         addStrong("$2,148 every year");
         addText(" with audit-ready Compliance PDFs.");
       } else {
@@ -328,7 +328,7 @@
         addStrong("$49 once");
         addText(" instead of ");
         addStrong("$180+");
-        addText(" in 1Password Individual subscriptions — save $131+ over 5 years with zero recurring billing.");
+        addText(" in typical cloud personal subscriptions — save $131+ over 5 years with zero recurring billing.");
       }
     }
   }
