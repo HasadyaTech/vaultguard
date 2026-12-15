@@ -316,19 +316,16 @@
         savingsText.appendChild(s);
       };
       if (mode === "smb") {
-        addText("Equip 25 employees for ");
-        addStrong("$249/year flat");
-        addText(" ($0.83/seat/mo) vs ");
-        addStrong("$2,397/year");
-        addText(" in typical cloud per-seat business plans — save ");
-        addStrong("$2,148 every year");
-        addText(" with audit-ready Compliance PDFs.");
+        addText("The ");
+        addStrong("SMB Team Edition");
+        addText(" (multi-seat offline Ed25519 licensing + Compliance PDFs) is in Early Access — contact ");
+        addStrong("hasadyatech@gmail.com");
+        addText(" for team pilots or acquisition inquiries.");
       } else {
-        addText("Pay ");
-        addStrong("$49 once");
-        addText(" instead of ");
-        addStrong("$180+");
-        addText(" in typical cloud personal subscriptions — save $131+ over 5 years with zero recurring billing.");
+        addStrong("Free Personal Edition");
+        addText(" is available today at no cost. Pro & SMB offline Ed25519 editions are coming soon — email ");
+        addStrong("hasadyatech@gmail.com");
+        addText(" for early access.");
       }
     }
   }
@@ -421,31 +418,31 @@
       ]
     },
     pro: {
-      kicker: "PRO PERSONAL LIFETIME · $49 ONE-TIME",
-      title: "Pro Lifetime + Offline Ed25519 Key",
-      desc: "Download VaultGuard Desktop free now, then paste your signed Ed25519 VG1.* license key in Settings -> Offline License to unlock BYOS Sync, Auto-Type, Windows Hello & vg CLI offline.",
-      filename: "VaultGuard-Setup-1.1.0.msi (+ Pro Ed25519 Key)",
+      kicker: "PRO PERSONAL EDITION · COMING SOON (EARLY ACCESS)",
+      title: "Pro Personal Edition — Early Access",
+      desc: "Start with Free Personal Edition today. Paid Pro offline Ed25519 licenses are not yet on sale — email hasadyatech@gmail.com to join Early Access or inquire about licensing.",
+      filename: "VaultGuard-Setup-1.1.0.msi (Free Personal Included)",
       filesize: "136.7 MB",
       hash: "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
       verifyCmd: "Get-FileHash .\\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256",
       steps: [
-        "Install VaultGuard Desktop and verify everything works locally on your PC.",
-        "Paste your offline Ed25519 VG1.* license key (zero internet check-in required).",
-        "Enable BYOS sync (OneDrive, NAS, S3/R2), Auto-Type, and vg run CLI."
+        "Download and test VaultGuard Free Personal Edition locally on Windows today.",
+        "Email hasadyatech@gmail.com to request notification when Pro Personal opens.",
+        "When available, Pro unlocks offline with a signed Ed25519 VG1.* key (zero telemetry)."
       ]
     },
     smb: {
-      kicker: "SMB TEAM PACK · $249/YEAR FLAT (UP TO 25 SEATS)",
-      title: "SMB Team Deployment Bundle",
-      desc: "Includes silent Intune/GPO Windows Installer MSI, offline Ed25519 25-seat license key, Team BYOS/S3/R2 sync, and Watchtower SOC 2 Compliance PDF exporter.",
-      filename: "VaultGuard-Setup-1.1.0.msi (+ SMB 25-Seat Ed25519 Key)",
+      kicker: "SMB TEAM EDITION · COMING SOON (EARLY ACCESS)",
+      title: "SMB Team Edition — Early Access",
+      desc: "Designed for Windows IT teams with silent MSI deployment, Team BYOS/S3/R2 sync, and Watchtower Compliance PDF reports. Not yet on sale — email hasadyatech@gmail.com for early access or inquiries.",
+      filename: "VaultGuard-Setup-1.1.0.msi (Evaluation Build)",
       filesize: "136.7 MB",
       hash: "0c01f3dd81df6c6cee8770a5a1a04d9eebe1a925b62209a78bd0f4277519eceb",
       verifyCmd: "msiexec /i VaultGuard-Setup-1.1.0.msi /qn",
       steps: [
-        "Deploy silently across Windows endpoints via Intune, GPO, or PowerShell (msiexec /i ... /qn).",
-        "Activate your signed offline 25-seat Ed25519 license & S3/R2 team vault.",
-        "Export Watchtower Compliance PDFs on demand for SOC 2 & cyber-insurance."
+        "Evaluate VaultGuard Desktop and silent MSI packaging locally.",
+        "Email hasadyatech@gmail.com for SMB Early Access or commercial licensing inquiries.",
+        "Offline Ed25519 seat keys require zero cloud SaaS tracking."
       ]
     }
   };
