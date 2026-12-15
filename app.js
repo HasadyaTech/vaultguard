@@ -412,7 +412,7 @@
       desc: "Closed Shadow DOM autofill with strict eTLD+1 phishing protection and OS Native Messaging IPC (zero open TCP ports).",
       filename: "VaultGuard-Extension-1.1.0-store.zip",
       filesize: "53 KB",
-      hash: "7d10e02b00cba0c2d6a9f94a60952bed7095e0e3a7d57018ea88d0e6de23806a",
+      hash: "7504c45ab7ae469a287ae91406256305e78bd0c7757e692a55c90148c26417e7",
       verifyCmd: "Get-FileHash .\\VaultGuard-Extension-1.1.0-store.zip -Algorithm SHA256",
       steps: [
         "Install VaultGuard Desktop (registers Native Messaging Host for deterministic ID imljjoeagfffcokljbcmmhlgcelfhfmi automatically).",
