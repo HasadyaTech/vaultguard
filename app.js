@@ -381,6 +381,8 @@
       desc: "Self-contained WiX Toolset MSI with VaultGuard Desktop, Chrome/Edge Native Messaging host auto-setup, and the vg developer CLI. Zero account required.",
       filename: "VaultGuard-Setup-1.1.0.msi",
       filesize: "136.7 MB",
+      downloadUrl: "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi",
+      downloadLabel: "Download MSI (136.7 MB)",
       hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "Get-FileHash .\\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256",
       steps: [
@@ -395,6 +397,8 @@
       desc: "Self-contained archive with VaultGuard.exe, VaultGuard.NativeHost.exe, vg.exe, Chrome/Edge MV3 extension, and register-browser-host.ps1.",
       filename: "VaultGuard-1.1.0-win-x64-portable.zip",
       filesize: "167.2 MB",
+      downloadUrl: "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-1.1.0-win-x64-portable.zip",
+      downloadLabel: "Download Portable ZIP (167.2 MB)",
       hash: "c37d6f29cfc2fc3e21f985e90c51d87545604dbd9680c4623e9c3f84de56052b",
       verifyCmd: "Get-FileHash .\\VaultGuard-1.1.0-win-x64-portable.zip -Algorithm SHA256",
       steps: [
@@ -409,6 +413,8 @@
       desc: "Closed Shadow DOM autofill with strict eTLD+1 phishing protection and OS Native Messaging IPC (zero open TCP ports).",
       filename: "VaultGuard-Extension-1.1.0-store.zip",
       filesize: "53 KB",
+      downloadUrl: "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Extension-1.1.0-store.zip",
+      downloadLabel: "Download Extension ZIP (53 KB)",
       hash: "92eb1d3181ec1af74e7b7e766a8e2a0b2c96a6d0245d59420e61941af76fafc0",
       verifyCmd: "Get-FileHash .\\VaultGuard-Extension-1.1.0-store.zip -Algorithm SHA256",
       steps: [
@@ -423,6 +429,8 @@
       desc: "Start with Free Personal Edition today. Paid Pro offline Ed25519 licenses are not yet on sale — email hasadyatech@gmail.com to join Early Access or inquire about licensing.",
       filename: "VaultGuard-Setup-1.1.0.msi (Free Personal Included)",
       filesize: "136.7 MB",
+      downloadUrl: "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi",
+      downloadLabel: "Download Free Personal MSI",
       hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "Get-FileHash .\\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256",
       steps: [
@@ -437,6 +445,8 @@
       desc: "Designed for Windows IT teams with silent MSI deployment, Team BYOS/S3/R2 sync, and Watchtower Compliance PDF reports. Not yet on sale — email hasadyatech@gmail.com for early access or inquiries.",
       filename: "VaultGuard-Setup-1.1.0.msi (Evaluation Build)",
       filesize: "136.7 MB",
+      downloadUrl: "https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi",
+      downloadLabel: "Download Evaluation MSI",
       hash: "2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725",
       verifyCmd: "msiexec /i VaultGuard-Setup-1.1.0.msi /qn",
       steps: [
@@ -455,6 +465,7 @@
   const modalFilesize = document.getElementById("modalFilesize");
   const modalHash = document.getElementById("modalHash");
   const modalSteps = document.getElementById("modalSteps");
+  const modalDownloadLink = document.getElementById("modalDownloadLink");
   const modalCopyHashBtn = document.getElementById("modalCopyHashBtn");
   const modalCloseBtn = document.getElementById("modalCloseBtn");
   const modalDoneBtn = document.getElementById("modalDoneBtn");
@@ -472,6 +483,10 @@
     if (modalFilename) modalFilename.textContent = pkg.filename;
     if (modalFilesize) modalFilesize.textContent = pkg.filesize;
     if (modalHash) modalHash.textContent = pkg.hash;
+    if (modalDownloadLink && pkg.downloadUrl) {
+      modalDownloadLink.setAttribute("href", pkg.downloadUrl);
+      modalDownloadLink.textContent = pkg.downloadLabel || "Download Now";
+    }
 
     if (modalSteps) {
       modalSteps.replaceChildren();

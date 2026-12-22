@@ -88,15 +88,17 @@ VaultGuard is **not a prototype or MVP** — it is a complete, end-to-end commer
 
 Serious buyers and evaluators can test the compiled self-contained Windows x64 installer directly:
 
-- **Installer:** `VaultGuard-Setup-1.1.0.msi` *(per-user MSI, zero admin rights required, clean uninstall via Windows Settings)*
-- **SHA-256:** `2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725`
+- **Installer:** [VaultGuard-Setup-1.1.0.msi](https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-Setup-1.1.0.msi) *(per-user MSI, zero admin rights required, clean uninstall via Windows Settings)*
+- **Portable ZIP:** [VaultGuard-1.1.0-win-x64-portable.zip](https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/VaultGuard-1.1.0-win-x64-portable.zip)
+- **Checksums:** [SHA256SUMS.txt](https://github.com/HasadyaTech/vaultguard/releases/download/v1.1.0/SHA256SUMS.txt)
+- **MSI SHA-256:** `2c5adcd6968356a42fd232950700324775794515964f65d3261568c1eed96725`
 
 ```powershell
 # Verify installer integrity before running
 Get-FileHash .\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256
 ```
 
-*(Upload `VaultGuard-Setup-1.1.0.msi` and `SHA256SUMS.txt` under GitHub **Releases** if you want buyers to download and test the app directly.)*
+Browse all downloads on the **[VaultGuard v1.1.0 Release Page](https://github.com/HasadyaTech/vaultguard/releases/tag/v1.1.0)**.
 
 ---
 
@@ -117,6 +119,7 @@ Get-FileHash .\VaultGuard-Setup-1.1.0.msi -Algorithm SHA256
 ### Contact for Acquisition & Private Repo Walkthrough (NDA)
 - **Company / Owner:** HasadyaTech — **Raed Hasadya**
 - **Email:** `hasadyatech@gmail.com`
+- **Marketplace Listing:** `YOUR_ACQUIRE_OR_FLIPPA_URL_HERE` *(optional — link your Acquire.com / Flippa / Microns listing)*
 
 ---
 
